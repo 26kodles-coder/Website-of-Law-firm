@@ -1,0 +1,49 @@
+ :root{--navy:#10243a;--navy2:#172f49;--gold:#c6a56a;--gold-light:#e0c58f;--ivory:#f5f1e8;--paper:#fbfaf6;--ink:#1c2935;--muted:#68727b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.7}.topline{background:#0b1b2c;color:#d6c29c;text-align:center;letter-spacing:.22em;font-size:10px;padding:9px 16px}.site-header{height:88px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;background:var(--navy);color:white;position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(198,165,106,.35)}.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:white}.brand-mark{font-family:Georgia,serif;font-size:42px;color:var(--gold);line-height:1}.brand strong{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;letter-spacing:.08em;font-weight:700}.brand small{display:block;color:#c8cbd0;font-size:8px;letter-spacing:.2em}.nav{display:flex;gap:32px}.nav a,.back-top{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#f4eee2;text-decoration:none}.nav a:hover,.back-top:hover{color:var(--gold-light)}.menu-toggle{display:none;background:none;border:1px solid #8f7a58;color:white;padding:7px 10px;font-size:20px}
+.hero{min-height:650px;position:relative;display:flex;align-items:center;padding:90px 12vw;background:linear-gradient(90deg,rgba(10,26,43,.96) 0%,rgba(10,26,43,.78) 52%,rgba(10,26,43,.35) 100%),url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1900&q=85") center/cover;color:white}.hero-content{position:relative;z-index:1;max-width:720px}.eyebrow{font-size:10px;letter-spacing:.22em;font-weight:700;color:#8c744e;margin:0 0 16px}.gold{color:var(--gold-light)}h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.04}h1{font-size:clamp(48px,6vw,82px);margin:0 0 22px;letter-spacing:-.02em}h1 em,h2 em{color:var(--gold);font-weight:500}.hero-copy{font-size:16px;color:#d6dce2;max-width:490px;margin-bottom:34px}.button{display:inline-flex;gap:28px;align-items:center;padding:14px 20px;text-decoration:none;text-transform:uppercase;font-size:10px;letter-spacing:.15em;font-weight:700}.button-gold{background:var(--gold);color:#10243a}.button-gold:hover{background:var(--gold-light)}.hero-seal{position:absolute;right:10%;bottom:13%;width:125px;height:125px;border:1px solid rgba(224,197,143,.7);border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#e0c58f;font-size:8px;letter-spacing:.2em;text-align:center}.hero-seal b{font-family:"Cormorant Garamond";font-size:27px;line-height:.9;margin:5px}
+.section{padding:110px 12vw}.section-kicker{font-size:10px;letter-spacing:.2em;color:#a28a60;font-weight:700}.intro{display:grid;grid-template-columns:1fr 2.2fr .8fr;gap:35px;align-items:start}.intro-copy{max-width:690px}.intro h2,.section-heading h2,.practice h2,.contact h2{font-size:clamp(42px,5vw,62px);margin:0 0 24px;color:var(--navy)}.lead{font-family:"Cormorant Garamond",serif;font-size:25px;line-height:1.35;color:#354351}.intro-copy>p:not(.eyebrow):not(.lead){color:var(--muted);font-size:14px}.text-link{display:inline-block;margin-top:17px;color:#8b7044;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:5px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.text-link span{padding-left:12px}.intro-ornament{align-self:center;justify-self:end;text-align:center;color:var(--gold);border:1px solid #d7c7a7;width:150px;height:150px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center}.intro-ornament span{font:70px Georgia}.intro-ornament small{font-size:7px;letter-spacing:.12em}
+.dark-section{background:var(--navy);color:white}.light{color:#d5b77e}.section-heading{margin:25px 0 45px}.section-heading h2{color:white}.people-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.person-card{display:grid;grid-template-columns:.85fr 1.15fr;background:#19334e;border:1px solid rgba(198,165,106,.28);min-height:330px}.portrait-placeholder{background:linear-gradient(145deg,#b7a17d,#64543d);display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#f8f0df;min-height:300px}.portrait-placeholder span{font-size:8px;letter-spacing:.2em}.portrait-placeholder b{font:70px "Cormorant Garamond";opacity:.7}.portrait-two{background:linear-gradient(145deg,#7e8a8d,#354b5c)}.person-info{padding:27px 24px}.person-info h3{font-size:30px;margin:0 0 2px}.person-role{color:var(--gold-light);font-size:12px;margin:0 0 17px}.person-bio{font-size:12px;color:#c8d0d8}.person-meta{font-size:10px;color:#b5c0ca}.person-meta strong{color:var(--gold-light)}.small-note{font-size:10px;color:#aab7c3;margin-top:24px}
+.practice-layout{display:grid;grid-template-columns:1fr 1.2fr;gap:10%;margin-top:30px}.muted{color:var(--muted);font-size:13px;max-width:350px}.practice-list>div{display:grid;grid-template-columns:45px 1fr;column-gap:20px;padding:18px 0;border-bottom:1px solid #ded8ca}.practice-list span{grid-row:span 2;color:#b0925c;font:20px "Cormorant Garamond"}.practice-list h3{font-size:26px;margin:0}.practice-list p{font-size:11px;color:var(--muted);margin:3px 0 0}
+.notice-band{background:#e9e1d1;text-align:center;padding:60px 20px;color:var(--navy)}.notice-symbol{font:70px Georgia;color:#b4935b;height:55px}.notice-band p{font:italic 27px "Cormorant Garamond";max-width:700px;margin:10px auto 18px}.notice-band span{font-size:9px;letter-spacing:.2em;color:#8a7149}
+.contact{background:var(--navy);color:white}.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:12%;margin-top:30px}.contact h2{color:white}.contact-copy{font-size:13px;color:#c4cdd5;max-width:470px;margin-bottom:35px}.contact-detail{border-top:1px solid rgba(198,165,106,.3);padding:14px 0}.contact-detail span{font-size:9px;letter-spacing:.2em;color:var(--gold-light)}.contact-detail p{font-size:13px;margin:3px 0;color:#e8e9e9}.contact-panel{background:#1a3550;padding:35px;border:1px solid rgba(198,165,106,.35);align-self:start}.panel-emblem{font:58px Georgia;color:var(--gold);border-bottom:1px solid rgba(198,165,106,.3);padding-bottom:15px}.contact-panel h3{font-size:25px;margin:20px 0 5px}.contact-panel p{font-size:11px;color:#c6d0d9}.contact-panel hr{border:0;border-top:1px solid rgba(198,165,106,.3);margin:25px 0}.light-link{color:var(--gold-light)}
+.footer{background:#0b1b2c;color:#aeb9c3;padding:28px 7vw;display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-brand strong{font-size:17px}.footer-brand .brand-mark{font-size:32px}.footer p{font-size:10px}.back-top{font-size:9px}.disclaimer{background:#071522;color:#8996a2;text-align:center;padding:14px 8vw;font-size:9px;line-height:1.6}
+@media(max-width:900px){.section{padding:80px 7vw}.intro{grid-template-columns:1fr 2fr}.intro-ornament{display:none}.hero{padding:80px 8vw}.site-header{padding:0 6vw}.nav{gap:16px}.nav a{font-size:9px}.person-card{grid-template-columns:.7fr 1.3fr}.person-info{padding:20px 17px}}
+@media(max-width:650px){.topline{font-size:8px}.site-header{height:74px}.brand strong{font-size:18px}.brand small{font-size:7px}.brand-mark{font-size:35px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:74px;left:0;right:0;background:#10243a;padding:18px 7vw 25px;flex-direction:column;gap:18px;border-top:1px solid rgba(198,165,106,.3)}.nav.open{display:flex}.nav a{font-size:11px}.hero{min-height:590px;padding:70px 7vw;background-position:58% center}.hero-seal{width:90px;height:90px;right:7%;bottom:7%}.hero-seal b{font-size:21px}.hero-copy{font-size:14px;max-width:300px}.intro{display:block}.intro-copy{margin-top:28px}.people-grid{grid-template-columns:1fr}.person-card{grid-template-columns:.8fr 1.2fr}.portrait-placeholder{min-height:290px}.practice-layout,.contact-grid{grid-template-columns:1fr;gap:35px}.practice-list{margin-top:8px}.section{padding:70px 7vw}.notice-band p{font-size:23px}.footer{flex-wrap:wrap;padding:25px 7vw}.footer p{order:3;width:100%;margin:0}.disclaimer{padding:14px 7vw}}
+@media(max-width:390px){.person-card{grid-template-columns:1fr}.portrait-placeholder{min-height:190px}.person-info{padding:22px}.hero-seal{display:none}}
+.portal-section{background:#f4f0e7;padding:85px 7vw}
+.portal-wrap{max-width:720px;margin:auto;background:#fff;padding:clamp(24px,5vw,52px);border:1px solid #dfd3bb;box-shadow:0 16px 45px #10243a14}
+.portal-kicker{font-size:10px;letter-spacing:.2em;color:#9a7945;font-weight:700}
+.portal-wrap h2{font:600 clamp(34px,5vw,50px)/1.1 "Cormorant Garamond",Georgia,serif;color:#10243a}
+.portal-intro{font-size:13px;color:#64717c}
+#enquiryForm{display:grid;gap:10px}
+#enquiryForm label{font-size:12px;font-weight:700;color:#26394b;margin-top:8px}
+#enquiryForm input:not([type=checkbox]),#enquiryForm select{width:100%;padding:13px;border:1px solid #d8d1c5;background:#fcfbf8;font:14px "DM Sans",sans-serif}
+#enquiryForm .consent{display:flex;align-items:flex-start;gap:10px;font-weight:400;line-height:1.5}
+.portal-button{background:#10243a;color:#f6eddd;border:0;padding:15px 20px;text-transform:uppercase;letter-spacing:.12em;font-size:10px;font-weight:700;cursor:pointer}
+.form-status{padding:12px;background:#f0eadc;color:#314354;font-size:12px}
+.portrait-placeholder {
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.portrait-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+.portrait-placeholder {
+    overflow: hidden;
+    position: relative;
+}
+
+.portrait-placeholder img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+}

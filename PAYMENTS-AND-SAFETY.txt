@@ -1,0 +1,22 @@
+PAYMENT SYSTEM — ARCHITECTURE, NOT A WORKING PAYMENT INTEGRATION
+
+Only enable payment for a particular service after the responsible advocates confirm
+that the service and fee arrangement are permitted under applicable professional rules.
+
+A proper payment flow:
+1. Backend creates an order using a payment provider's secret API credentials.
+2. Customer completes payment on the provider's hosted checkout page.
+3. Provider sends a signed webhook to your backend.
+4. Backend verifies webhook signature and amount with the provider.
+5. Backend marks the order paid only after verification and issues a numbered receipt.
+
+Never put secret keys in browser JavaScript. Never trust a browser redirect as proof
+of payment. Never collect or store card numbers, CVVs, UPI PINs or banking passwords.
+Do not mark an order paid based only on a success message shown by the browser.
+Do not build a fee/payment button until professional review is complete.
+
+This starter intentionally does not include payment collection, online legal advice,
+ratings, testimonials, case upload or client solicitation. Advocates in India are
+subject to professional conduct rules, including restrictions on advertising and
+solicitation. Obtain Bar Council/professional and privacy review before enabling
+consultation booking, fees, payments or client-facing portals.
